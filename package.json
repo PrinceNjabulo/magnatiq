@@ -1,0 +1,13 @@
+{
+  "name": "magnatiq",
+  "version": "1.0.0",
+  "description": "MagnatiQ Marketing Solutions",
+  "scripts": {
+    "build": "echo 'Static HTML project - no build required'",
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
